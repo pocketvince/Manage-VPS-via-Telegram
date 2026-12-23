@@ -41,3 +41,7 @@ Or to be able to send me the new IP of my VPS by message (yes, I tested a lot of
 Readme generator: https://www.makeareadme.com/
 
 Ouiheberg (affiliate link): https://www.ouiheberg.com/panel/aff.php?aff=452
+
+## License
+
+MIT, see [LICENSE](LICENSE).
